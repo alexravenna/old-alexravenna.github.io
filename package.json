@@ -10,7 +10,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.6",
+    "@astrojs/check": "^0.9.8",
     "@astrojs/svelte": "^7.2.5",
     "astro": "^5.17.1",
     "devicons-astro": "^0.4.0",
